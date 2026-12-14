@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>org.vectra.benchmarks</id>
+  <name>Vectra</name>
+  <summary>CPU vs GPU Benchmarking Studio</summary>
+  <description>Benchmark and compare CPU and GPU performance for Parallel & Distributed Computing courses. Measure scaling, thermal performance, and PCIe-aware timing.</description>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <url type="homepage">https://github.com/goharabbas/pdc-project</url>
+  <update_contact>goharabbas@users.noreply.github.com</update_contact>
+  
+  <!-- Categories -->
+  <category>Education</category>
+  <category>Science</category>
+  <category>Engineering</category>
+  <category>Benchmarking</category>
+  
+  <!-- Keywords -->
+  <keyword>benchmark</keyword>
+  <keyword>cpu</keyword>
+  <keyword>gpu</keyword>
+  <keyword>parallel</keyword>
+  <keyword>distributed</keyword>
+  <keyword>computing</keyword>
+  <keyword>pdc</keyword>
+  <keyword>benchmarking</keyword>
+  
+  <!-- Provides and Replaces (for future versioning) -->
+  <provides>org.vectra.benchmarks</provides>
+  
+  <!-- Dependencies -->
+  <requires>
+    <requirement>
+      <app>flatpak</app>
+    </requirement>
+  </requires>
+  
+  <!-- Launchable descriptor -->
+  <launchable>
+    <desktopfile>vectra.desktop</desktopfile>
+  </launchable>
+</component>

@@ -1,0 +1,30 @@
+{
+  "app-id": "org.vectra.benchmarks",
+  "sdk": "org.freedesktop.Sdk//23.08",
+  "runtime": "org.freedesktop.Platform//23.08",
+  "finish-args": [
+    "--socket=talk",
+    "--socket=pipewire-media-session",
+    "--device=dri",
+    "--talk-to=org.freedesktop.portal.Portals",
+    "--talk-to=org.freedesktop.Secret.DBus",
+    "--talk-to=org.freedesktop.imf.bus1"
+  ],
+  "modules": [
+    {
+      "name": "vectra-app",
+      "builddir": "app",
+      "sources": [
+        {
+          "path": ".",
+        }
+      ],
+      "options": {
+        "env": {
+          "VITE_DEV_SERVER_URL": "",
+          "ELECTRON_NO_ATOM": "1"
+        }
+      }
+    }
+  ]
+}

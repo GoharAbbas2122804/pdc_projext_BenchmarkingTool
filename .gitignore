@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+app/node_modules/
+
+# Rust build artifacts
+engine/target/
+
+# Vite / Electron build outputs
+app/dist/
+app/release/
+.vite/
+
+# Logs & OS files
+*.log
+.DS_Store

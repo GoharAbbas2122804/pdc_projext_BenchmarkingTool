@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<flatpakref>
+  <application id="org.vectra.benchmarks" andriun="1" launch="flatpak run org.vectra.benchmarks">
+    <runtime>org.freedesktop.Platform/x86_64/23.08</runtime>
+    <sdk>org.freedesktop.Sdk/x86_64/23.08</sdk>
+    <finish-args>
+      <arg>--talk-to=org.freedesktop.portal.Portals</arg>
+      <arg>--talk-to=org.freedesktop.Secret.DBus</arg>
+      <arg>--device=dri</arg>
+      <arg>--talk-to=org.freedesktop.imf.bus1</arg>
+      <arg>--talk-to=org.freedesktop.Flash.Player</arg>
+      <arg>--talk-to=org.freedesktop.Video.Daemon</arg>
+      <arg>--talk-to=org.freedesktop.audio.PolicyKit1</arg>
+      <arg>--talk-to=org.freedesktop.Keyring</arg>
+      <arg>--talk-to=org.freedesktop.Secret.Service</arg>
+      <arg>--talk-to=org.freedesktop.Platform.ffmpeg</arg>
+      <arg>--talk-to=org.freedesktop.Platform.qt5</arg>
+      <arg>--talk-to=org.freedesktop.Platform.libopenblas</arg>
+      <arg>--talk-to=org.freedesktop.Platform vulkan</arg>
+    </finish-args>
+    <finish-args type="run">
+      <arg>--talk-to=org.freedesktop.portal.Portals</arg>
+    </finish-args>
+  </application>
+</flatpakref>

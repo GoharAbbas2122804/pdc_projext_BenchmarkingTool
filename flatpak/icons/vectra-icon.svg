@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Cool-graphite studio chassis -->
+    <linearGradient id="bgGrad" x1="64" y1="36" x2="448" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d2636"/>
+      <stop offset="50%" stop-color="#111722"/>
+      <stop offset="100%" stop-color="#090c12"/>
+    </linearGradient>
+
+    <!-- Brushed metallic squircle border -->
+    <linearGradient id="rimGrad" x1="56" y1="36" x2="456" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748b" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f98c30" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Dual radial ambiance matching app canvas -->
+    <radialGradient id="cobaltAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(152 148) rotate(45) scale(190)">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(328 286) rotate(130) scale(210)">
+      <stop offset="0%" stop-color="#f98c30" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#e86d12" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0b0e14" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- CPU multi-lane left blade -->
+    <linearGradient id="cpuBlade" x1="104" y1="128" x2="256" y2="394" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="48%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+
+    <!-- Parallel CPU trace accent -->
+    <linearGradient id="cobaltTrace" x1="176" y1="128" x2="256" y2="276" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+
+    <!-- Signal Amber GPU vector spear -->
+    <linearGradient id="gpuBlade" x1="408" y1="128" x2="230" y2="394" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffc078"/>
+      <stop offset="45%" stop-color="#f98c30"/>
+      <stop offset="100%" stop-color="#d9580a"/>
+    </linearGradient>
+
+    <!-- Precision Emerald crossover spark -->
+    <linearGradient id="apexCore" x1="256" y1="292" x2="256" y2="352" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ee7b7"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <clipPath id="squircleClip">
+      <rect x="28" y="28" width="456" height="456" rx="108"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#squircleClip)">
+    <rect x="28" y="28" width="456" height="456" rx="108" fill="url(#bgGrad)"/>
+    <rect x="28" y="28" width="456" height="456" rx="108" fill="url(#cobaltAura)"/>
+    <rect x="28" y="28" width="456" height="456" rx="108" fill="url(#amberAura)"/>
+
+    <!-- Subtle compute grid lines -->
+    <g stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1.5">
+      <line x1="28" y1="164" x2="484" y2="164"/>
+      <line x1="28" y1="256" x2="484" y2="256"/>
+      <line x1="28" y1="348" x2="484" y2="348"/>
+      <line x1="164" y1="28" x2="164" y2="484"/>
+      <line x1="256" y1="28" x2="256" y2="484"/>
+      <line x1="348" y1="28" x2="348" y2="484"/>
+    </g>
+
+    <!-- Recessed inner frame -->
+    <rect x="48" y="48" width="416" height="416" rx="90" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1.5"/>
+
+    <!-- Parallel CPU lane trace -->
+    <path d="M174 134 L212 134 L249 218 L218 232 Z" fill="url(#cobaltTrace)"/>
+
+    <!-- Symmetrical V Left Wing (CPU silver-cobalt) -->
+    <path d="M104 134 L162 134 L256 340 L256 394 L228 394 L104 134 Z" fill="url(#cpuBlade)"/>
+
+    <!-- Symmetrical V Right Wing (GPU Signal Amber spear) -->
+    <path d="M350 134 L408 134 L284 394 L228 394 L350 134 Z" fill="url(#gpuBlade)"/>
+
+    <!-- Crisp bevel highlight on GPU blade -->
+    <path d="M350 134 L363 134 L241 394 L228 394 Z" fill="#ffe2be" fill-opacity="0.42"/>
+
+    <!-- Precision Emerald apex diamond centered at crossing -->
+    <path d="M256 286 L276 318 L256 350 L236 318 Z" fill="url(#apexCore)"/>
+    <path d="M256 296 L268 318 L256 340 L244 318 Z" fill="#ecfdf5" fill-opacity="0.6"/>
+  </g>
+
+  <!-- Unclipped outer rim stroke -->
+  <rect x="28" y="28" width="456" height="456" rx="108" stroke="url(#rimGrad)" stroke-width="3"/>
+</svg>
