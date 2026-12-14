@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Vectra
+Comment=CPU vs GPU Benchmarking Studio for Parallel & Distributed Computing
+Exec=vectra %U
+Terminal=false
+Type=Application
+Categories=Development;Science;Education;System;
+Keywords=benchmark;cpu;gpu;parallel;distributed;computing;pdc;flops;throughput;
+StartupWMClass=Vectra
+Icon=io.github.goharabbas2122804.Vectra

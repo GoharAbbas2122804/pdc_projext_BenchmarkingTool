@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.goharabbas2122804.Vectra</id>
+  <name>Vectra</name>
+  <summary>CPU vs GPU Benchmarking Studio</summary>
+  <developer id="io.github.goharabbas2122804">
+    <name>Gohar Abbas</name>
+  </developer>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <description>
+    <p>
+      Vectra is a cross-platform CPU vs GPU benchmarking studio built for Parallel &amp; Distributed Computing.
+      Compare single-core and multi-core CPU scaling against Vulkan/GPU compute kernels, inspect hardware
+      topology, monitor live system telemetry, and export benchmark reports to PDF, CSV, JSON, and Markdown.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.goharabbas2122804.Vectra.desktop</launchable>
+  <url type="homepage">https://github.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool</url>
+  <url type="bugtracker">https://github.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool/issues</url>
+  <url type="vcs-browser">https://github.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool</url>
+  <categories>
+    <category>Development</category>
+    <category>Science</category>
+    <category>Education</category>
+  </categories>
+  <keywords>
+    <keyword>benchmark</keyword>
+    <keyword>cpu</keyword>
+    <keyword>gpu</keyword>
+    <keyword>vulkan</keyword>
+    <keyword>parallel</keyword>
+    <keyword>distributed</keyword>
+  </keywords>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="0.1.0" date="2026-12-15">
+      <description>
+        <p>Initial public release of Vectra CPU vs GPU Benchmarking Studio.</p>
+      </description>
+    </release>
+  </releases>
+</component>

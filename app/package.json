@@ -1,9 +1,44 @@
 {
   "name": "pdc-benchmark-studio",
+  "productName": "Vectra",
   "version": "0.1.0",
   "private": true,
   "description": "CS-424 Parallel & Distributed Computing Benchmarking Suite",
+  "author": "Gohar Abbas",
+  "license": "MIT",
+  "homepage": "https://github.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool",
   "main": "electron/main.js",
+  "build": {
+    "appId": "io.github.goharabbas2122804.Vectra",
+    "productName": "Vectra",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "../engine/target/release/pdc-engine",
+        "to": "pdc-engine"
+      }
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb",
+        "rpm"
+      ],
+      "icon": "build/icons",
+      "category": "Development",
+      "executableName": "vectra",
+      "synopsis": "CPU vs GPU Benchmarking Studio",
+      "description": "Benchmark and compare CPU and GPU performance for Parallel & Distributed Computing."
+    }
+  },
   "scripts": {
     "dev:vite": "vite --host 127.0.0.1 --port 5174",
     "dev:electron": "wait-on http://127.0.0.1:5174 && electron .",

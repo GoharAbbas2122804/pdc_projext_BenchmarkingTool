@@ -1,0 +1,78 @@
+{
+  "id": "io.github.goharabbas2122804.Vectra",
+  "runtime": "org.freedesktop.Platform",
+  "runtime-version": "24.08",
+  "sdk": "org.freedesktop.Sdk",
+  "base": "org.electronjs.Electron2.BaseApp",
+  "base-version": "24.08",
+  "sdk-extensions": [
+    "org.freedesktop.Sdk.Extension.rust-stable",
+    "org.freedesktop.Sdk.Extension.node20"
+  ],
+  "command": "vectra",
+  "separate-locales": false,
+  "finish-args": [
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--device=all"
+  ],
+  "modules": [
+    {
+      "name": "pdc-engine",
+      "buildsystem": "simple",
+      "build-options": {
+        "append-path": "/usr/lib/sdk/rust-stable/bin",
+        "env": {
+          "CARGO_HOME": "/run/build/pdc-engine/cargo"
+        }
+      },
+      "build-commands": [
+        "cargo --offline fetch --manifest-path engine/Cargo.toml --verbose",
+        "cargo --offline build --release --manifest-path engine/Cargo.toml",
+        "install -Dm755 engine/target/release/pdc-engine /app/vectra/resources/pdc-engine"
+      ],
+      "sources": [
+        {
+          "type": "git",
+          "url": "https://github.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool.git",
+          "tag": "v0.1.0"
+        },
+        "cargo-sources.json"
+      ]
+    },
+    {
+      "name": "vectra",
+      "buildsystem": "simple",
+      "build-options": {
+        "append-path": "/usr/lib/sdk/node20/bin",
+        "env": {
+          "XDG_CACHE_HOME": "/run/build/vectra/flatpak-node/cache",
+          "npm_config_offline": "true",
+          "npm_config_cache": "/run/build/vectra/flatpak-node/npm-cache"
+        }
+      },
+      "build-commands": [
+        "npm --prefix app ci --offline",
+        "npm --prefix app run build",
+        "mkdir -p /app/vectra/resources/app",
+        "cp app/package.json /app/vectra/resources/app/",
+        "cp -r app/electron app/dist /app/vectra/resources/app/",
+        "install -Dm755 flatpak/vectra-wrapper.sh /app/bin/vectra",
+        "install -Dm644 flatpak/io.github.goharabbas2122804.Vectra.desktop /app/share/applications/io.github.goharabbas2122804.Vectra.desktop",
+        "install -Dm644 flatpak/io.github.goharabbas2122804.Vectra.metainfo.xml /app/share/metainfo/io.github.goharabbas2122804.Vectra.metainfo.xml",
+        "install -Dm644 flatpak/icons/vectra-icon.svg /app/share/icons/hicolor/scalable/apps/io.github.goharabbas2122804.Vectra.svg",
+        "install -Dm644 app/build/icons/256x256.png /app/share/icons/hicolor/256x256/apps/io.github.goharabbas2122804.Vectra.png",
+        "install -Dm644 app/build/icons/512x512.png /app/share/icons/hicolor/512x512/apps/io.github.goharabbas2122804.Vectra.png"
+      ],
+      "sources": [
+        {
+          "type": "git",
+          "url": "https://github.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool.git",
+          "tag": "v0.1.0"
+        },
+        "node-sources.json"
+      ]
+    }
+  ]
+}
