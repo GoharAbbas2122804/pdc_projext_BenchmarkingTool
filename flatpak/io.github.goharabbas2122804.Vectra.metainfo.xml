@@ -33,6 +33,28 @@
     <keyword>distributed</keyword>
   </keywords>
   <content_rating type="oars-1.1" />
+  <screenshots>
+    <screenshot type="default">
+      <caption>CPU vs GPU head-to-head latency comparison (dark mode)</caption>
+      <image>https://raw.githubusercontent.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool/master/docs/screenshots/02-cpu-vs-gpu-dark.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Benchmark Dashboard (light mode)</caption>
+      <image>https://raw.githubusercontent.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool/master/docs/screenshots/01-dashboard-light.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Stress Lab live compute and thermal monitor</caption>
+      <image>https://raw.githubusercontent.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool/master/docs/screenshots/03-stress-lab-dark.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>Scaling Curves and GPU tipping point analysis</caption>
+      <image>https://raw.githubusercontent.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool/master/docs/screenshots/04-scaling-curves-dark.jpg</image>
+    </screenshot>
+    <screenshot>
+      <caption>CPU-Z style hardware inventory inspector</caption>
+      <image>https://raw.githubusercontent.com/GoharAbbas2122804/pdc_projext_BenchmarkingTool/master/docs/screenshots/05-cpuz-inspector-dark.jpg</image>
+    </screenshot>
+  </screenshots>
   <releases>
     <release version="0.1.0" date="2026-12-15">
       <description>
